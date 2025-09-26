@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas del Mundo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="imagenes/logome.png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="imagenes/logome.png" alt="Logo Recetas">
+                    <h1>Recetas del Mundo</h1>
+                </a>
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">☰</label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="recetas-colombianas.html">Colombia</a></li>
+                    <li><a href="recetas-mexico.html">México</a></li>
+                    <li><a href="#">España</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Carrusel simple -->
+        <div class="carrusel">
+            <input type="radio" name="slides" id="slide1" checked>
+            <input type="radio" name="slides" id="slide2">
+            <input type="radio" name="slides" id="slide3">
+            
+            <div class="slides">
+                <div class="slide slide1">
+                    <div class="slide-text">
+                        <h2>Recetas Colombianas</h2>
+                        <p>Descubre los sabores auténticos de Colombia</p>
+                        <a href="recetas-colombianas.html" class="btn">Ver recetas</a>
+                    </div>
+                </div>
+                <div class="slide slide2">
+                    <div class="slide-text">
+                        <h2>Recetas Mexicanas</h2>
+                        <p>Disfruta de la comida mexicana tradicional</p>
+                        <a href="recetas-mexico.html" class="btn">Ver recetas</a>
+                    </div>
+                </div>
+                <div class="slide slide3">
+                    <div class="slide-text">
+                        <h2>Recetas Españolas</h2>
+                        <p>Prueba los platos típicos de España</p>
+                        <a href="#" class="btn">Ver recetas</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="navigation">
+                <label for="slide1" class="nav-btn"></label>
+                <label for="slide2" class="nav-btn"></label>
+                <label for="slide3" class="nav-btn"></label>
+            </div>
+        </div>
+
+        <!-- Sección de video -->
+        <section class="video-section">
+            <div class="video">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/78ccUWCuwDE" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h2>Recetas del mundo</h2>
+                <p>Descubre los sabores auténticos de cada rincón del planeta. Desde la pasta fresca de Italia hasta los tacos callejeros de México, nuestra colección de recetas te llevará en un viaje culinario sin salir de tu cocina.</p>
+                <p>Aprende técnicas tradicionales, conoce historias detrás de cada plato y sorprende a tu paladar con combinaciones únicas de especias, texturas y aromas. ¡Cada receta es una puerta abierta a una nueva cultura!</p>
+                <a href="#" class="btn">Más información</a>
+            </div>
+        </section>
+
+        <!-- Sección de recetas -->
+        <section class="recipes">
+            <h2>Recetas destacadas</h2>
+            <div class="recipe-list">
+                <div class="recipe-card">
+                    <img src="imagenes/bandeja-paisa.gif" alt="Bandeja Paisa">
+                    <h3>Bandeja Paisa</h3>
+                    <p>Plato típico colombiano con frijoles, arroz, carne y más.</p>
+                    <a href="recetas-colombianas.html" class="btn-small">Ver receta</a>
+                </div>
+                <div class="recipe-card">
+                    <img src="imagenes/tacos.jpg" alt="Tacos al Pastor">
+                    <h3>Tacos al Pastor</h3>
+                    <p>Deliciosos tacos mexicanos con carne adobada y piña.</p>
+                    <a href="recetas-mexico.html" class="btn-small">Ver receta</a>
+                </div>
+                <div class="recipe-card">
+                    <img src="imagenes/paella española.jpg" alt="Paella">
+                    <h3>Paella Española</h3>
+                    <p>Arroz con mariscos y verduras, típico de España.</p>
+                    <a href="#" class="btn-small">Ver receta</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Recetas del Mundo - Todos los derechos reservados</p>
+            <div class="social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
